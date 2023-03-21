@@ -1,0 +1,40 @@
+
+- General information
+    - Description - Building an eLibrary service for customers
+    - User Needs - The user needs a device that can access the web
+- Technical requirements
+    - Frontend - React
+    - Backend - Spring Boot
+    - Database - PostgreSQL 
+    - Cloud - Heroku? AWS?
+- Functional requirements
+    - User login/register system
+        - The user is able to create a new account, log in, change account details, and delete the account.
+        - Large
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
+    - Borrowing a book
+        - The user is able to borrow a book once he has created an account and logged in
+        - Medium
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
+    - Renewing a loan
+        - User is able to renew loans 
+        - Medium
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
+    - Table of all the books 
+        - Admin is able to edit/delete/add new books
+        - Medium
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
+    - List of registered users
+        - Admin is able to see a list of all the registered users
+        - Medium
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
+    - Book search/filter
+        - User is able to filter books by genre/search by name
+        - Large
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
