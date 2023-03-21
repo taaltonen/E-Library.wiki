@@ -1,0 +1,4 @@
+- Decided scrum practices
+  - Bi-Weekly meeting - (Mondays 14:00-15:00)
+- Product Backlog - [Trello](https://trello.com/b/Me5LrJPo/elibrary-project)
+- There is roughly time for 7 two-week sprints -> ended up with 10 sprints in total.
